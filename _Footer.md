@@ -1,1 +1,1 @@
-[Hypersynergism source](https://github.com/Ferlieloi/synergism-hypersynergy) · [Report an issue](https://github.com/Ferlieloi/synergism-hypersynergy/issues) · Original mod by [ahvonenj](https://github.com/ahvonenj)
+[Read the wiki on the website](https://ferlieloi.github.io/synergism-hypersynergy/docs/wiki/index.html) · [Source](https://github.com/Ferlieloi/synergism-hypersynergy) · [Report an issue](https://github.com/Ferlieloi/synergism-hypersynergy/issues)
